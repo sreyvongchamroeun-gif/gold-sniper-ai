@@ -1,1 +1,11 @@
-{"name":"gold-sniper-ai","version":"2.0.0","type":"module","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.21.2","openai":"^5.0.0"},"engines":{"node":">=20"}}
+{
+  "name": "gold-sniper-ai",
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "web-push": "^3.6.7"
+  },
+  "engines": { "node": ">=20" }
+}
